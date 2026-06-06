@@ -1,0 +1,38 @@
+export const products = [
+  {
+    id: 1,
+    name: "Satin Pink Midi Dress",
+    category: "Women",
+    type: "midi",
+    image: "https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=400",
+    new_price: 1299,
+    old_price: 2499,
+  },
+  {
+    id: 9,
+    name: "Cropped Denim Jacket",
+    category: "Women",
+    type: "jacket",
+    image: "https://images.unsplash.com/photo-1645389430952-b66df6175236?w=600&auto=format&fit=crop&q=60",
+    new_price: 1199,
+    old_price: 1999,
+  },
+  {
+    id: 17,
+    name: "Blush Pink Cargo Joggers",
+    category: "Women",
+    type: "jogger",
+    image: "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400",
+    new_price: 799,
+    old_price: 1599,
+  },
+  {
+    id: 25,
+    name: "Elegant Black Maxi Gown",
+    category: "Women",
+    type: "maxi",
+    image: "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=400",
+    new_price: 1899,
+    old_price: 3499,
+  },
+];
